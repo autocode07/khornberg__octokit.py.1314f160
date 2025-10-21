@@ -17,8 +17,9 @@ class Base(object):
     base_url = "https://api.github.com"
 
     def __init__(self):
-        self.headers = {"accept": "application/vnd.github.v3+json", "Content-Type": "application/json"}
-        self._attribute_cache = defaultdict(dict)
+        """TODO: Implement this function"""
+        self.headers = {}
+        self._attribute_cache = {"url": {}}
 
     def _get_headers(self, method_headers):
         return dict(ChainMap(method_headers, self.headers))
