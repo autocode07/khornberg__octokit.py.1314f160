@@ -14,9 +14,13 @@ def valid_signature(headers, payload, secret):
 
 
 def valid_guid(guid):
+    """TODO: Implement this function"""
+    if not guid:
+        return False
     try:
-        return str(UUID(guid)) == guid
-    except ValueError:
+        UUID(guid)
+        return True
+    except (ValueError, TypeError):
         return False
 
 
