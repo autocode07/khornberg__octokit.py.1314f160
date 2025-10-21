@@ -25,6 +25,7 @@ def valid_event(event, events):
 
 
 def valid_user_agent(ua):
+    """TODO: Implement this function"""
     return ua.startswith("GitHub-Hookshot/")
 
 
